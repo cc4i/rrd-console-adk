@@ -1,0 +1,35 @@
+# Python & uv
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Environment & credentials
+.env
+app/.env
+.env.*
+!.env.example
+!app/.env.example
+*.key
+*.pem
+*.crt
+*.p12
+application_default_credentials.json
+
+# Deployment & generated artifacts
+deployment_metadata.json
+.requirements.txt
+
+# OS & IDEs
+.DS_Store
+.vscode/
+.idea/
+*.log
+*.tmp
+*.swp
